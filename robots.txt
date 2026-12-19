@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ggprao.github.io/sri-manikanta-real-estate/sitemap.xml
