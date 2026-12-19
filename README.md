@@ -5,10 +5,10 @@
 A creative, fully static website (plain HTML/CSS/JS, no build step, no external
 dependencies) with 3D animations: tilt-on-hover cards, a rotating 3D cube of the
 six property categories, parallax hero layers, gold-shimmer title, scroll-reveal
-animations, poster gallery with lightbox, and floating Call / WhatsApp buttons.
+animations, cinematic header video banner, poster gallery with lightbox, and floating Call / WhatsApp buttons.
 
 **Services:** Open Plots • Houses • Apartments • Farm Lands • Commercial • Ventures
-**Buy • Sell • Rent • Lease** — Mobile: [+91 9703938087](tel:+919703938087)
+**Buy • Sell • Rent** — Mobile: [+91 9703938087](tel:+919703938087)
 **Your Property... Our Priority... మీ ఆస్తి... మా బాధ్యత...**
 
 ## Files
@@ -16,7 +16,7 @@ animations, poster gallery with lightbox, and floating Call / WhatsApp buttons.
 - `index.html` — the whole website (inline CSS + JS, self-contained)
 - `assets/` — posters and banners used by the site
   - `poster-english.jpg`, `poster-telugu.jpg`, `poster-vertical.jpg`
-  - `banner-navy-gold.webp`, `banner-sunrise.webp`
+  - `header-video.mp4` — cinematic header banner video (autoplay, muted, loop)
 - `.nojekyll` — tells GitHub Pages to serve files as-is
 
 ## Run locally
